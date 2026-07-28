@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body
+        {
+            background-color:#bdf4c6;
+        }
+        .container
+        {
+            width:250px;
+            background:rgb(177, 175, 232);
+            margin:100px auto;
+            padding:40px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+            text-align:center;
+        }
+        input
+        {
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid rgb(225, 165, 165);
+            border-radius:5px;
+            font-size:16px;
+        }
+        button
+        {
+            width:100%;
+            padding:10px;
+            background-color:#007bff;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:18px;
+            cursor:pointer;
+        }
+        nav
+        {
+        background-color:#333;
+        padding:15px;
+        }
+        nav ul
+        {
+            list-style:none;
+            display:flex;
+            justify-content:flex-end;
+        }
+        nav ul li
+        {
+            margin-left:20px;
+        }
+        nav ul li a
+        {
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+        }
+        nav ul li a:hover
+        {
+            color:yellow;
+        }
+    </style>
+<nav>
+    <div>
+        <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    </div>
+</nav>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form>
+            <input
+            type="email"
+            placeholder="Enter Email"
+            required>
+            <input
+            type="password"
+            placeholder="Enter Password"
+            required>
+            <button type="submit">
+                Login
+            </button>
+        </form>
+    </div>
+</body>
+</html>
+
